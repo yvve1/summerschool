@@ -1,0 +1,8 @@
+use phyphox audio amplitude on two different phones to record the sound from the two decives
+export the data using the format cvs(comma, decimalpoint)
+connect the amplitude from the phones to file1 and file2 
+under the file meta you should find a file named time, connect it to time1 or 2 corresponding to which device you used
+
+depending on which phone and device you used you might need to calibrate the threshold for the lowest db for a sound to be counted as a reading from the detector
+but you can easily calibrate this by looking at the peaks in phyphox and chosing a value a bit less than that
+
